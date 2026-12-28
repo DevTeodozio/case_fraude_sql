@@ -74,7 +74,7 @@ projeto-sql-fraude/
 ├── queries(consultas sql)/
 │   ├── tabela_unificada.sql    ← ETL: constrói a abt_fraude
 │   └── queries_analiticas.sql         ← queries de todas as seções do relatório
-
+|
 ├── apresentacao/
 │   └── insights_fraude.pptx           ← deck executivo com os achados
 └── assets/                             ← gráficos usados no relatório
