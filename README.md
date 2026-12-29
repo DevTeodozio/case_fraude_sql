@@ -8,6 +8,25 @@ Análise SQL de **150.000 transações** para mapear fatores de risco de fraude,
 🎯 Apresentação executiva: [`apresentacao/insights_fraude.pptx`](apresentacao/insights_fraude.pptx)
 
 ---
+## 🗄️ Fonte de Dados e Estrutura das Tabelas
+
+Os dados utilizados neste projeto fazem parte do Capstone de Detecção de Fraudes da pós-graduação em Ciência de Dados & IA (base relacional estruturada para análise SQL).
+
+* **Amostras para visualização:** Uma prévia com as primeiras 100 linhas de cada tabela está disponível na pasta [`datasets/sample/`](./datasets/sample/).
+* **Bases Completas:** Devido ao tamanho original dos arquivos, os datasets completos estão hospedados externamente. **[Acessar Datasets Completos (Google Drive)](https://drive.google.com/drive/folders/1oaYY08F44IJGd3eGWvEmEzyag1LBfXOW?usp=drive_link)**.
+
+### Dicionário Resumido das Tabelas
+
+| Arquivo | Descrição |
+| :--- | :--- |
+| `transacoes.csv` | Tabela fato principal contendo os registros e detalhes das transações analisadas. |
+| `scores_modelo.csv` | Pontuações de risco geradas por modelos preditivos para cada transação. |
+| `scores_financeiros.csv` | Indicadores e métricas financeiras associadas ao perfil transacional. |
+| `scores_comportamentais.csv` | Métricas de comportamento histórico para detecção de anomalias. |
+| `dim_paises.csv` | Tabela dimensão com informações geográficas e códigos dos países. |
+| `dim_categorias.csv` | Tabela dimensão com a classificação das categorias de estabelecimentos/operações. |
+
+---
 
 ## Contexto do problema
 
